@@ -2,7 +2,7 @@ Welcome to the **DS Desktop Notify** wiki! In the following page you will see ho
 
 # Importing DS Desktop Notify to your project
 
-So far only **.jar** builds are available for this library, unfortunately. I am figuring out ways to get this project submitted to a repository, so you can expect releases for Maven in the future (most likely for a 1.0 release). In the meantime, setting up local artifacts in your PC and linking from there or simply adding the compiled .jar file as dependency the old-fashioned way are your best options.
+So far only **.jar** builds are available for this library, unfortunately. I am figuring out ways to get this project submitted to a repository, so you can expect releases for Maven in the future (most likely for a 1.0 release). In the meantime, [registering the library manually in your PC](https://stackoverflow.com/a/4955695/6425776) and linking from there or simply adding the compiled .jar file as dependency the old-fashioned way are your best options.
 
 # Usage
 
